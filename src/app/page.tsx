@@ -55,7 +55,7 @@ export default function Home() {
     location: "Minneapolis, MN",
     degree: "Bachelor of Science, Honors Program",
     majors: "Data Science & Computer Science",
-    grad: "May 2027",
+    grad: "May 2028",
     gpa: "3.8",
     coursework: [
       "Data Structures & Algorithms (CSCI 4041)",
